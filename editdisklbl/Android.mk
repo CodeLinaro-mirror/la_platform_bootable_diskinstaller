@@ -14,7 +14,7 @@ LOCAL_CFLAGS := -O2 -g -W -Wall -Werror
 
 LOCAL_MODULE := editdisklbl
 LOCAL_STATIC_LIBRARIES := libdiskconfig_host libcutils liblog
-LOCAL_MODULE_TAGS := eng
+LOCAL_MODULE_TAGS := debug
 
 include $(BUILD_HOST_EXECUTABLE)
 
